@@ -1,0 +1,13 @@
+{
+  "KPlugin": {
+    "Name": "Workarea Margin",
+    "Description": "Fits the active window to the usable work area with a 10 px margin on every side.",
+    "Icon": "window-restore",
+    "Id": "workarea-margin",
+    "Version": "1.0",
+    "License": "MIT"
+  },
+  "X-Plasma-API": "javascript",
+  "X-Plasma-MainScript": "code/main.js",
+  "KPackageStructure": "KWin/Script"
+}
