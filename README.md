@@ -26,3 +26,5 @@ scaled displays.
 
 A window whose minimum size exceeds the calculated target cannot physically
 fit within all four margins; KWin/application size constraints take precedence.
+
+<img width="600" alt="kwin" src="https://github.com/user-attachments/assets/e9404918-feaa-4faa-826b-8197438c3ee3" />
